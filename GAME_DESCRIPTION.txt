@@ -1,0 +1,87 @@
+URP DRIVING  -  open-world town driving game
+=====================================================================
+
+AT A GLANCE
+  Engine ........... Unity 6 (6000.0.35f1), Universal Render Pipeline (URP)
+  Language ......... C#
+  Worked on ........ Project created Feb 6, 2025; main build-out May 12 - May 28, 2025
+  Status ........... Most complete project in this portfolio. Playable Windows
+                     and Mac builds exist (see ..\playable-builds\).
+  Latest version ... Assets/99.7%done.unity  (last saved May 28, 2025)
+  Earlier attempt .. ..\prototypes\cars-one  (the first driving test, Jan 2025)
+
+WHAT IT IS
+  A free-roam driving game set in a hand-built small town. You drive a car
+  around a full map of streets, houses, a church, a graveyard, a school and
+  other buildings, with a speedometer, a gear indicator and a minimap on screen.
+
+  The town is the big achievement here: the final scene has roughly 4,900
+  objects. Buildings and roofs were modeled one at a time with Unity's
+  ProBuilder tool, placed on 9 terrain tiles, and connected by a road network
+  (the roads are named - e.g. "Campus Drive" and "Main Street" - and photos of
+  real brick buildings were used as texture references, so the map looks to be
+  modeled on a real place. [TO FILL IN: confirm which town and say so - that is a
+  great portfolio detail.])
+
+FEATURES
+  - Drivable car with custom arcade physics (Rigidbody based): acceleration,
+    top speed, braking, friction and sideways grip so the car does not slide
+  - Drive / Reverse gear toggle
+  - On-screen HUD: speed in mph and current gear (TextMesh Pro)
+  - Two cameras you can switch between: third-person follow camera that
+    orbits with the mouse, and a first-person camera
+  - Minimap: an overhead camera that follows and rotates with the car,
+    rendered to a texture on the HUD
+  - Large hand-built town: houses, roofs, church, graveyard, school,
+    mailboxes, trees, road signs and traffic lights
+
+CONTROLS  (read from the scripts)
+  Hold Shift ...... build up speed (throttle)
+  W ............... drive forward        S ... brake
+  A / D ........... steer
+  R ............... switch between Drive and Reverse
+                    (in Reverse, S drives backward and W brakes)
+  E ............... switch first-person / third-person camera
+  Mouse ........... orbit the third-person camera
+
+CODE WRITTEN FOR THIS GAME
+  Assets/Scripts/CarController.cs .. car physics, gears, speed + gear HUD
+  Assets/FollowCamera.cs ........... mouse-orbit third-person camera
+  Assets/CameraSwitcher.cs ......... first/third-person toggle
+  Assets/LimitCamera.cs ............ overhead minimap camera
+
+SKILLS THIS SHOWS
+  Level design and world building at scale, 3D modeling with ProBuilder,
+  terrain, importing and texturing map/mesh data, vehicle physics scripting,
+  camera systems, UI/HUD, minimap with render textures, building a game for
+  two platforms (Windows + macOS).
+
+THIRD-PARTY ASSETS USED  (credit these; see licensing note in ..\README.txt)
+  ARCADE - FREE Racing Car, EasyRoads3D, CS - Signs Free, Road sign - Big pack,
+  Traffic Lights System, Darth_Artisan Free Trees, FastMesh, Pandazole Ultimate
+  Pack, IgniteCoders Simple Water Shader, Brick Material Red Rough-Hewn,
+  TextMesh Pro.
+
+HOW TO OPEN IT
+  1. Install Unity 6000.0.35f1 through Unity Hub.
+  2. In Unity Hub choose Add > Add project from disk and pick this folder.
+     The first open takes a while - Unity rebuilds its Library cache.
+  3. Open the scene Assets/99.7%done.unity and press Play.
+
+WHAT WAS LEFT OUT OF THIS COPY
+  - About 45 older scene saves (work-in-progress versions such as
+    "prettymuchdone", "okweregettingthere", "save1"...) and their templates.
+  - Three .unitypackage backup exports.
+  - Unity's Library / Temp / Logs / UserSettings folders (auto-regenerated).
+  Everything is still in the original project folder on the PC at
+  C:\Users\wescr\URP Driving if any of it is ever needed.
+
+NOTES BEFORE PUTTING IT ON GITHUB
+  - This folder is about 1.9 GB, mostly large map meshes (.obj/.fbx/.glb) and
+    textures. Git LFS is required (the .gitattributes file here sets it up).
+  - Assets/TooManyHomes.glb is 112 MB - over GitHub's 100 MB limit for a
+    normal file, so it can only be pushed through Git LFS.
+  - The folders Assets/ardh and Assets/uhoh hold the same set of files twice
+    (about 335 MB each). The final scene uses at least one of them. Removing
+    the unused duplicate inside the Unity editor would shrink the repo a lot,
+    as would deleting test meshes that the final scene no longer uses.

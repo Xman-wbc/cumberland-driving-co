@@ -1,0 +1,462 @@
+# Blender 4.1.1 MTL File: 'TooManyHomes.blend'
+# www.blender.org
+
+newmtl 1Home
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd othertextures/wallsiding.png
+
+newmtl 2Brick
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd othertextures/Poliigon_BrickReclaimedRunning_7787_BaseColor.jpg
+
+newmtl 3Church_Roof
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd othertextures/grey_roof_01_diff_1k.jpg
+
+newmtl 4Default_Roof
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd othertextures/grey_roof_01_diff_1k.jpg
+
+newmtl ASPHALT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Asphalt010/Asphalt010_Color.png
+
+newmtl BRIDGE_DEFAULT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Kd 0.250980 0.250980 0.250980
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+
+newmtl BRIDGE_PILLAR_DEFAULT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Kd 0.250980 0.250980 0.250980
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+
+newmtl BUILDING_DEFAULT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd othertextures/wallsiding.png
+
+newmtl CHAIN_LINK_FENCE_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Fence006/Fence006_Color.png
+map_d OSM2World/textures/cc0textures/Fence006/Fence006_Color.png
+
+newmtl CONCRETE_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Concrete034/Concrete034_Color.jpg
+
+newmtl EARTH_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Ground042/Ground042_Color.jpg
+
+newmtl ENTRANCE_DEFAULT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/DE19F1FreisingDoor00005_small.png
+
+newmtl FIREHYDRANT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Kd 0.400000 0.000000 0.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+
+newmtl GARAGE_DOOR_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/DE20F1GarageDoor00001.jpg
+
+newmtl GLASS_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/custom/Glass/Glass_Color.jpg
+
+newmtl GRASS_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Ground003/Ground003_Color.jpg
+
+newmtl GRAVEL_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Gravel004/Gravel004_Color.jpg
+
+newmtl MAT_0_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd shtuffagain/AlmostDoneMap.obj_textures/tex-4932311707051259558.png
+map_d shtuffagain/AlmostDoneMap.obj_textures/tex-4932311707051259558.png
+
+newmtl MAT_1_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd shtuffagain/AlmostDoneMap.obj_textures/tex-6051529829117203831.png
+map_d shtuffagain/AlmostDoneMap.obj_textures/tex-6051529829117203831.png
+
+newmtl MAT_2_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd shtuffagain/AlmostDoneMap.obj_textures/tex-206-15493189232739488744.png
+map_d shtuffagain/AlmostDoneMap.obj_textures/tex-206-15493189232739488744.png
+
+newmtl MAT_3_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd shtuffagain/AlmostDoneMap.obj_textures/tex-14627404822327301736.png
+map_d shtuffagain/AlmostDoneMap.obj_textures/tex-14627404822327301736.png
+
+newmtl MAT_4_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Asphalt010/Asphalt010_Color.png
+
+newmtl MAT_4_1
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/road_marking_crossing.png
+
+newmtl MAT_5_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Ground042/Ground042_Color.jpg
+
+newmtl MAT_6_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Plastic010/Plastic010_Color.jpg
+
+newmtl MAT_7_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Fabric032/Fabric032_Color.jpg
+
+newmtl METAL_FENCE_POST_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Kd 0.368627 0.388235 0.400000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+
+newmtl PITCH_TENNIS_CLAY_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/clay.jpg
+
+newmtl PITCH_TENNIS_CLAY_1
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/pitchTennis.png
+
+newmtl PLASTIC_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Plastic010/Plastic010_Color.jpg
+
+newmtl POWER_TOWER_HORIZONTAL_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/powertower_horizontal.png
+map_d OSM2World/textures/powertower_horizontal.png
+
+newmtl POWER_TOWER_VERTICAL_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/powertower_vertical.png
+map_d OSM2World/textures/powertower_vertical.png
+
+newmtl RAIL_BALLAST_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Gravel020/Gravel020_Color.jpg
+
+newmtl ROAD_MARKING_DASHED_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Asphalt010/Asphalt010_Color.png
+
+newmtl ROAD_MARKING_DASHED_1
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/road_marking_dash.png
+
+newmtl ROCK_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Rock034/Rock034_Color.jpg
+
+newmtl SAND_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Ground033/Ground033_Color.jpg
+
+newmtl STEEL_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Metal002/Metal002_Color.jpg
+
+newmtl TARTAN_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/Fabi2-putz1.png
+
+newmtl TENNIS_NET_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/tennis_net.png
+map_d OSM2World/textures/tennis_net.png
+
+newmtl TERRAIN_DEFAULT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Ground003/Ground003_Color.jpg
+
+newmtl TREE_BILLBOARD_BROAD_LEAVED_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/arbaro_tree_broad_leaved.png
+map_d OSM2World/textures/arbaro_tree_broad_leaved.png
+
+newmtl TREE_BILLBOARD_BROAD_LEAVED_FRUIT_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/apfelbaum_alpha.png
+map_d OSM2World/textures/apfelbaum_alpha.png
+
+newmtl TREE_BILLBOARD_CONIFEROUS_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd OSM2World/textures/arbaro_tree_coniferous.png
+map_d OSM2World/textures/arbaro_tree_coniferous.png
+
+newmtl WATER_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/P1140080E_Water.jpg
+
+newmtl WOOD_0
+Ns 92.156860
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd OSM2World/textures/cc0textures/Wood026/Wood026_Color.jpg
